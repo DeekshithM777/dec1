@@ -3,3 +3,5 @@ def name():
 
 a="deekshith is don"    
 c="don"
+k="i am winner"
+print(k)
