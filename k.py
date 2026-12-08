@@ -2,7 +2,7 @@ def name():
     print("deekshith")
 
 a="darshan is dine"
-c="don"
+c="winner"
 k="i am winner"
 print(k)
 
