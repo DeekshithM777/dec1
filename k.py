@@ -9,3 +9,5 @@ print(k)
 def add():
     print(12+4)
 add()
+
+print("nijja warrior")
